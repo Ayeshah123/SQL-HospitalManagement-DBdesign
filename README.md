@@ -42,7 +42,10 @@ The database consists of three related tables:
 
 ---
 
-## 🤝 Let's Connect
+## 👩‍💻 Author
+Ayesha Batool
 
-* **LinkedIn:** https://www.linkedin.com/in/ayesha-analyst/
-* **Email:** [ayeshabatool160@gmail.com](mailto:ayeshabatool160@gmail.com)
+# 🤝 Let's Connect
+
+- [LinkedIn](https://www.linkedin.com/in/ayesha-analyst/)
+- [Email](mailto:ayesha.batool.career@gmail.com)
